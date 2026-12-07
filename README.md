@@ -1,4 +1,4 @@
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" width="100%" alt="Emelian Chkaira, Software Engineer: Mobile, Backend and AI"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" width="100%" alt="Emelian Chkaira, Software Engineer"></picture></p>
 
 <p align="center"><a href="https://emelianchkaira.netlify.app"><img src="https://img.shields.io/badge/Portfolio-0d6b63?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio"></a> <a href="https://linkedin.com/in/emelianchkaira"><img src="https://img.shields.io/badge/LinkedIn-1f5c9e?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a> <a href="mailto:emelianchkaira@gmail.com"><img src="https://img.shields.io/badge/Email-a8461f?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a> <a href="https://drive.google.com/file/d/1PYwTuFZD-7OBwdc1wkQh5hgu_jyv-oMB/view?usp=sharing"><img src="https://img.shields.io/badge/CV-843672?style=for-the-badge&logo=readme&logoColor=white" alt="CV"></a></p>
 
@@ -37,4 +37,4 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/education-dark.svg"><img src="assets/education-light.svg" width="100%" alt="Education, CISPA hackathon result and languages"></picture>
 
-<p align="center"><sub>I am looking for a software engineering role or internship in the Netherlands. Say hello · <a href="https://lnkd.in/p/egmXnF-f">my hackathon post</a></sub></p>
+<p align="center"><sub>I am looking for a software engineering internship or job in the Netherlands. Say hello · <a href="https://lnkd.in/p/egmXnF-f">my hackathon post</a></sub></p>
